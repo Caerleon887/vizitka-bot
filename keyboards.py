@@ -3,12 +3,12 @@ from telegram import ReplyKeyboardMarkup
 from config import ADMIN_ID
 
 MENU = ReplyKeyboardMarkup(
-    [["Услуги", "Цены"], ["Контакты", "Записаться"]],
+    [["Послуги", "Ціни"], ["Контакти", "Записатися"]],
     resize_keyboard=True,
 )
 
 ADMIN_MENU = ReplyKeyboardMarkup(
-    [["Услуги", "Цены"], ["Контакты", "Записаться"], ["Заявки"]],
+    [["Послуги", "Ціни"], ["Контакти", "Записатися"], ["Заявки"]],
     resize_keyboard=True,
 )
 

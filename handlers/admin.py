@@ -12,7 +12,7 @@ async def show_applications(update: Update, context: ContextTypes.DEFAULT_TYPE):
     applications = get_applications()
 
     if not applications:
-        await update.message.reply_text("Заявок пока нет.")
+        await update.message.reply_text("Заявок поки немає.")
         return
 
     lines = []
